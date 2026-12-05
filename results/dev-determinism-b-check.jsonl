@@ -1,0 +1,3 @@
+{"problem": "Win95pts-AppOK.json", "threshold": 0.008, "decide": "on", "instances": 65536, "disagreements": 0, "n_pos_exact": 31382, "n_pos_released": 31382}
+{"problem": "cpcs54-var_0.json", "threshold": 0.495, "decide": "on", "instances": 8192, "disagreements": 0, "n_pos_exact": 4096, "n_pos_released": 0.5}
+{"problems": 2, "with_disagreement": 0, "n_pos_mismatch": 0}

@@ -1,0 +1,17 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["decide-step-bench"],
+  "steps": [
+    {"name": "select a problem", "actions": [{"click": "[data-problem='cpcs54-var_11']"}], "expect": [{"text": ["#sheet-title", "cpcs54-var_11"]}, {"text": ["#sheet", "5,649"]}]},
+    {"name": "select an excluded problem", "actions": [{"click": "[data-problem='Win95pts-PrtPath']"}], "expect": [{"visible": "#sheet .flag"}, {"text": ["#sheet .flag", "4 of 65,536"]}]},
+    {"name": "compare two problems", "actions": [{"select": ["#compare", "Win95pts-DSApplctn"]}], "expect": [{"count": ["#sheet thead th", 3]}, {"text": ["#export", "both problems"]}]},
+    {"name": "open methods", "actions": [{"click": "details summary"}], "expect": [{"visible": "details[open] li"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"before": [{"click": "[data-problem='Win95pts-DSApplctn']"}], "trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "colorSchemes": ["dark"],
+  "minTabStops": 8
+}

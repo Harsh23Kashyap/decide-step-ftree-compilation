@@ -1,0 +1,379 @@
+{
+ "validator": "validate/validate_eval.py",
+ "label": "separately implemented local validation",
+ "inputs": {
+  "results/eval-file/analysis.json": "e8a0b6ee28aef6ef674151dda3d85aefbc7129a86a6f3d3f71ea69fb68fa3860",
+  "results/eval-file/check.jsonl": "3274834e3fd7c98b8133411a85a00286c9855619a12c19a10fc21815341fba27",
+  "results/eval-file/progress.jsonl": "5d57d5c0840b96615ed78fa327b3e36611a275d5a2f3fa82eabfbd50f1b7d52d"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "cohort is 40 problems, 30 win95pts and 10 cpcs54",
+   "ok": true,
+   "detail": "40"
+  },
+  {
+   "name": "progress lists exactly the cohort in order",
+   "ok": true,
+   "detail": "40 rows"
+  },
+  {
+   "name": "every run returned 0 without timeout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "one receipt per cohort problem",
+   "ok": true,
+   "detail": "40 receipts"
+  },
+  {
+   "name": "receipt input hashes match the problem files",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "summaries are exactly cohort x {on, off}",
+   "ok": true,
+   "detail": "80"
+  },
+  {
+   "name": "receipt Win95pts-DSApplctn.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt Win95pts-DrvOK.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt Win95pts-DrvSet.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt Win95pts-DskLocal.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt Win95pts-EPSGrphc.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt Win95pts-FllCrrptdBffr.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt Win95pts-FntInstlltn.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt Win95pts-GrphcsRltdDrvrSttngs.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt Win95pts-NetPrint.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt Win95pts-NtwrkCnfg.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt Win95pts-PTROFFLINE.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt Win95pts-PgOrnttnOK.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt Win95pts-PrntngArOK.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt Win95pts-PrntrAccptsTrtyp.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt Win95pts-PrtCbl.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt Win95pts-PrtDriver.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt Win95pts-PrtMem.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt Win95pts-PrtMpTPth.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt Win95pts-PrtOn.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt Win95pts-PrtPScript.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt Win95pts-PrtPaper.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt Win95pts-PrtPath.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt Win95pts-PrtPort.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt Win95pts-PrtQueue.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt Win95pts-PrtSel.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt Win95pts-PrtSpool.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt Win95pts-PrtTimeOut.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt Win95pts-ScrnFntNtPrntrFnt.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt Win95pts-TnrSpply.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt Win95pts-TrTypFnts.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt cpcs54-var_10.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt cpcs54-var_11.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt cpcs54-var_12.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt cpcs54-var_2.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt cpcs54-var_3.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt cpcs54-var_4.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt cpcs54-var_5.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt cpcs54-var_6.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt cpcs54-var_8.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt cpcs54-var_9.json printed on then off",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "every summary equals the receipt stdout record",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "summary identity: name, arm, threshold, target, features, mask sum and size",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "check rows are exactly cohort x {on, off}",
+   "ok": true,
+   "detail": "80 rows"
+  },
+  {
+   "name": "circuit model count consistent with exact negatives and disagreement count",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "released n_pos matches exact count",
+   "ok": true,
+   "detail": "80 of 80 rows match"
+  },
+  {
+   "name": "analysis.units recomputed",
+   "ok": true,
+   "detail": "37 vs 37"
+  },
+  {
+   "name": "analysis.excluded_for_disagreement recomputed",
+   "ok": true,
+   "detail": "['Win95pts-PrtMpTPth.json', 'Win95pts-PrtPath.json', 'Win95pts-PrtPort.json'] vs ['Win95pts-PrtMpTPth.json', 'Win95pts-PrtPath.json', 'Win95pts-PrtPort.json']"
+  },
+  {
+   "name": "analysis.fewer_calls_with_decide recomputed",
+   "ok": true,
+   "detail": "36 vs 36"
+  },
+  {
+   "name": "analysis.discordant recomputed",
+   "ok": true,
+   "detail": "36 vs 36"
+  },
+  {
+   "name": "analysis.verdict recomputed",
+   "ok": true,
+   "detail": "supported vs supported"
+  },
+  {
+   "name": "analysis.mechanism_same_output_units recomputed",
+   "ok": true,
+   "detail": "28 vs 28"
+  },
+  {
+   "name": "analysis p recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "analysis geometric mean recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "analysis bootstrap interval within 2 percent",
+   "ok": true,
+   "detail": "[3.883186331025116, 17.940843614169648] vs [3.883186331025116, 17.940843614169648]"
+  },
+  {
+   "name": "analysis omega_T means recomputed",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "swap call counts between two summaries (reorder)",
+   "rejected": true
+  },
+  {
+   "name": "change one call count (score change)",
+   "rejected": true
+  },
+  {
+   "name": "change one call count in summary and receipt",
+   "rejected": true
+  },
+  {
+   "name": "drop a cohort problem (membership change)",
+   "rejected": true
+  },
+  {
+   "name": "add a development-slice problem (membership change)",
+   "rejected": true
+  },
+  {
+   "name": "swap decide on and off records (label flip)",
+   "rejected": true
+  },
+  {
+   "name": "flip a disagreement count in check.jsonl",
+   "rejected": true
+  },
+  {
+   "name": "edit the reported count in analysis.json",
+   "rejected": true
+  },
+  {
+   "name": "reorder progress rows",
+   "rejected": true
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 36,
+  "units": 37,
+  "excluded_for_disagreement": [
+   "Win95pts-PrtMpTPth.json",
+   "Win95pts-PrtPath.json",
+   "Win95pts-PrtPort.json"
+  ],
+  "fewer_calls_with_decide": 36,
+  "discordant": 36,
+  "sign_test_p_one_sided": 1.4551915228366852e-11,
+  "geo_mean_ratio_off_over_on": 7.629528147484703,
+  "ratio_ci95": [
+   3.883186331025116,
+   17.940843614169648
+  ],
+  "verdict": "supported",
+  "mechanism_same_output_units": 28,
+  "omega_T_mean": {
+   "Win95pts": 18.74074074074074,
+   "cpcs54": 19.3
+  },
+  "model_count_same_units": 37
+ }
+}

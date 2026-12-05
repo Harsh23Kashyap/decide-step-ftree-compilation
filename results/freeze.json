@@ -1,0 +1,19 @@
+{
+ "label": "protocol",
+ "sealed_at": "2026-12-01T22:50:30+0530",
+ "files": {
+  "PROTOCOL.md": "9b3b5921699fc3d469e7ca1d16bb1db287bdb52abe388598d74717c655a732a3",
+  "environment/pyproject.toml": "1fcee8c516e830efb6a504dd903793593fbb7b4e3806f9ab48f84703f3129f0a",
+  "environment/uv.lock": "f594342972b4bbbdf64e64759f1e0ab05bb858b6d16e23f951f91d07ca99a626",
+  "private/bnc2d/src/compile_bnc.py": "a0586d800341e6a9069100f9cc003d2b8a9bbc2533fe945d7cd04020938bd99b",
+  "private/bnc2d/src/global_config.py": "0301d7fd010c4b3d85dd9bbe2ea107e45c65e10b3abfbb591ee856161ccf99a4",
+  "private/bnc2d/src/joint_tree.py": "fa9ca1fb42feb985c8bf6ff4b71b414eeb1a9d0ee4c8d1ccc26b474e02f3f3ea",
+  "private/run_compiler.py": "ca5f714720f995c292531072127e443c77f1b5a5a7fd7b7f9b23666ae06c397a",
+  "scripts/analyze.py": "82c015a19ba2e30a813f7705ad082ecf47d81976a08fddcc1c0ea444ec8638ef",
+  "scripts/check_masks.py": "9792e0177ddde849b796e81f93279b235989f6fa1019635c471ed7543b1da3b9",
+  "scripts/run_eval.py": "ddee1f110cae2be6b55c6f91eb6735d15f66ee942f535c3a3b59de9d0428fa6d",
+  "src/bnc_exact.py": "167a00f96a62429e30ae7aa74b61bfb78a1cb31808ba697df625cce5c8561b42",
+  "src/cohort.py": "de7b47b0c35244e300575954329de23c0f9676c5ddfa30edbbf6c8c1d74e8f36",
+  "tests/test_study.py": "e50f13d246158fef4ddb240b0586c0cdafb88ebae364f4e74b1c48d9c73baadb"
+ }
+}

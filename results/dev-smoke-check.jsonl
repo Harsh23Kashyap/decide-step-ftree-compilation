@@ -1,0 +1,2 @@
+{"problem": "Win95pts-AppOK.json", "threshold": 0.008, "decide": null, "instances": 65536, "disagreements": 0, "n_pos_exact": 31382, "n_pos_released": 31382}
+{"problems": 1, "with_disagreement": 0, "n_pos_mismatch": 0}

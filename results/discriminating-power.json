@@ -1,0 +1,17 @@
+{
+ "dev_paired_units_same_process": 3,
+ "dev_ratio_off_over_on_calls": {
+  "Win95pts-AppOK": 3.764,
+  "Win95pts-CblPrtHrdwrOK": 12.968,
+  "Win95pts-DataFile": 3.937
+ },
+ "dev_units_with_fewer_calls_on": "3 of 3 paired (plus 2 of 2 cpcs54 unpaired across processes)",
+ "cohort_n": 40,
+ "sign_test_critical_k_one_sided_alpha_0.05": 26,
+ "power_at_true_proportion_0.8": 0.992,
+ "minimum_detectable_proportion_power_0.8": 0.7,
+ "precision_floor_halfwidth": 0.155,
+ "n_needed_for_floor_at_p_0.5": 40,
+ "paper_ordering_check": "omega_T < omega + |X| on 5 of 5 dev problems (win95pts 17 < 24 three times; cpcs54 24 < 26, 18 < 26)",
+ "decision": "nnf node count is identical between arms on 5 of 5 dev problems, so size cannot discriminate; the endpoint was changed to the recursive call count"
+}

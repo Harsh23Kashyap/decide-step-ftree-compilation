@@ -1,0 +1,18 @@
+{
+ "units": 36,
+ "excluded_for_disagreement": [],
+ "fewer_calls_with_decide": 35,
+ "discordant": 35,
+ "sign_test_p_one_sided": 2.9103830456733704e-11,
+ "geo_mean_ratio_off_over_on": 408.54884703666414,
+ "ratio_ci95": [
+  110.03609727236979,
+  1508.9786196018981
+ ],
+ "verdict": "supported",
+ "mechanism_same_output_units": 30,
+ "omega_T_mean": {
+  "Win95pts": 18.620689655172413,
+  "cpcs54": 19.0
+ }
+}

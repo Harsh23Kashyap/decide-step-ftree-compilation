@@ -1,0 +1,22 @@
+{
+ "units": 37,
+ "excluded_for_disagreement": [
+  "Win95pts-PrtMpTPth.json",
+  "Win95pts-PrtPath.json",
+  "Win95pts-PrtPort.json"
+ ],
+ "fewer_calls_with_decide": 36,
+ "discordant": 36,
+ "sign_test_p_one_sided": 1.4551915228366852e-11,
+ "geo_mean_ratio_off_over_on": 7.629528147484703,
+ "ratio_ci95": [
+  3.883186331025116,
+  17.940843614169648
+ ],
+ "verdict": "supported",
+ "mechanism_same_output_units": 28,
+ "omega_T_mean": {
+  "Win95pts": 18.74074074074074,
+  "cpcs54": 19.3
+ }
+}

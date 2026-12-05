@@ -1,0 +1,6 @@
+{"problem": "Win95pts-AppOK.json", "threshold": 0.008, "decide": "off", "instances": 65536, "disagreements": 0, "n_pos_exact": 31382, "n_pos_released": 31382}
+{"problem": "Win95pts-CblPrtHrdwrOK.json", "threshold": 0.158, "decide": "off", "instances": 65536, "disagreements": 0, "n_pos_exact": 16867, "n_pos_released": 16867}
+{"problem": "Win95pts-DataFile.json", "threshold": 0.008, "decide": "off", "instances": 65536, "disagreements": 0, "n_pos_exact": 31382, "n_pos_released": 31382}
+{"problem": "cpcs54-var_0.json", "threshold": 0.495, "decide": "off", "instances": 8192, "disagreements": 0, "n_pos_exact": 4096, "n_pos_released": 0.5}
+{"problem": "cpcs54-var_1.json", "threshold": 0.872, "decide": "off", "instances": 8192, "disagreements": 0, "n_pos_exact": 4096, "n_pos_released": 0.5}
+{"problems": 5, "with_disagreement": 0, "n_pos_mismatch": 0}
