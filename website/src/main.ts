@@ -75,7 +75,8 @@ function render(data: Data): void {
   app.innerHTML = `
   <section class="split" aria-labelledby="q" style="margin-top:0">
     <div>
-      <h1 id="q">How much search does the early decision step save when a Bayesian network classifier is compiled into a circuit?</h1>
+      <h1 id="q">Early decisions in classifier compilation</h1>
+<details class="study-question"><summary>Read the full question</summary><p>How much search does the early decision step save when a Bayesian network classifier is compiled into a circuit?</p></details>
       <p class="lede">Zhang and Darwiche compile the class formula of a Bayesian network classifier, the set of feature instances that receive one class, by walking a feature tree cut from a jointree. Their Table 2 reports a mean compile width of ${v(data, "C10", 1)} on win95pts and ${v(data, "C10", 3)} on cpcs54, below the width of brute force.</p>
       <div class="finding">
         <p class="label">Our finding, the authors' compiler on win95pts and cpcs54 at the problem-file thresholds</p>
