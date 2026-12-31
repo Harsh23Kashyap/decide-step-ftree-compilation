@@ -1,5 +1,7 @@
 # What the early decision step buys in f-tree compilation
 
+[Study website](https://harsh23kashyap.github.io/decide-step-ftree-compilation/)
+
 This project tests one part of the compiler from Zhang and Darwiche, "Scaling the Explanation of Multi-Class Bayesian Network Classifiers" (arXiv 2603.14594v1). The compiler turns a Bayesian network classifier into a class formula over an f-tree. Its released code (bnc2d, commit e10f10f) has a decide step that returns early once a partial feature instantiation fixes the class for every completion. We asked how many recursive compile calls that step saves, holding everything else fixed.
 
 ## Finding
