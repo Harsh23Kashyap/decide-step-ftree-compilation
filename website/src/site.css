@@ -113,3 +113,6 @@ summary { cursor: pointer; font-family: var(--head); font-size: 1.125rem; displa
 details > div { padding: 8px 0 16px; }
 ul.plain { padding-left: 20px; margin: 0 0 12px; }
 ul.plain li { margin-bottom: 4px; max-width: 68ch; }
+
+.chart .compact-call-ratio { min-width: 0; max-width: 32rem; }
+.chart .compact-call-ratio .tick { font-size: 14px; }

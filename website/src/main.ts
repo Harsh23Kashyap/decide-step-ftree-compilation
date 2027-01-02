@@ -41,23 +41,29 @@ function bars(c: Case, onFraction = c.calls_on / c.calls_off): string {
   </div>`;
 }
 
+const compactCallRatio = matchMedia("(max-width: 760px)");
+
 function chart(cases: Case[], selected: string): string {
-  const W = 1000, H = 170, L = 96, R = 24, lo = 0, hi = Math.log10(20000);
+  const compact = compactCallRatio.matches;
+  const W = compact ? 260 : 1000;
+  const H = compact ? 217 : 170;
+  const L = compact ? 21 : 96, R = 24, lo = 0, hi = Math.log10(20000);
+  const bottom = H - 34;
   const x = (r: number) => L + ((Math.log10(r) - lo) / (hi - lo)) * (W - L - R);
-  const lanes: Record<string, number> = { win95pts: 56, cpcs54: 112 };
+  const lanes: Record<string, number> = { win95pts: compact ? 77 : 56, cpcs54: compact ? 146 : 112 };
   const ticks = [1, 10, 100, 1000, 10000];
   const used = cases.filter((c) => !c.excluded);
   const dots = used.map((c, i) => {
     const sel = c.problem === selected;
     const y = lanes[c.network] + ((i % 5) - 2) * 4;
-    return `<circle class="dot${sel ? " sel" : ""}" cx="${x(ratioOf(c)).toFixed(1)}" cy="${y}" r="${sel ? 6 : 4.5}"><title>${esc(c.problem)}: ${fmtRatio(ratioOf(c))}</title></circle>${sel ? `<circle class="ring" cx="${x(ratioOf(c)).toFixed(1)}" cy="${y}" r="10"></circle>` : ""}`;
+    return `<circle class="dot${sel ? " sel" : ""}" cx="${x(ratioOf(c)).toFixed(1)}" cy="${y}" r="${sel ? 6 : compact ? 3.5 : 4.5}"><title>${esc(c.problem)}: ${fmtRatio(ratioOf(c))}</title></circle>${sel ? `<circle class="ring" cx="${x(ratioOf(c)).toFixed(1)}" cy="${y}" r="10"></circle>` : ""}`;
   }).join("");
-  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Dot strip of the off over on call ratio for ${used.length} evaluated problems on a log axis, win95pts and cpcs54 in separate rows; the selected problem is ringed">
-    ${ticks.map((t) => `<line class="gridline" x1="${x(t)}" x2="${x(t)}" y1="28" y2="136"></line><text class="tick" x="${x(t)}" y="156" text-anchor="middle">${fmt(t)}</text>`).join("")}
-    <line class="unity" x1="${x(1)}" x2="${x(1)}" y1="28" y2="136"></line>
-    <text class="tick" x="${L - 12}" y="60" text-anchor="end">win95pts</text>
-    <text class="tick" x="${L - 12}" y="116" text-anchor="end">cpcs54</text>
-    <text class="tick" x="${W - R}" y="18" text-anchor="end">calls off over calls on, log scale</text>
+  return `<svg class="${compact ? "compact-call-ratio" : ""}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Dot strip of the off over on call ratio for ${used.length} evaluated problems on a log axis, win95pts and cpcs54 in separate rows; the selected problem is ringed">
+    ${ticks.map((t) => `<line class="gridline" x1="${x(t)}" x2="${x(t)}" y1="28" y2="${bottom}"></line><text class="tick" x="${x(t)}" y="${H - 14}" text-anchor="middle">${compact && t >= 1000 ? `${t / 1000}k` : fmt(t)}</text>`).join("")}
+    <line class="unity" x1="${x(1)}" x2="${x(1)}" y1="28" y2="${bottom}"></line>
+    <text class="tick" x="${compact ? L + 5 : L - 12}" y="${compact ? 53 : 60}" text-anchor="${compact ? "start" : "end"}">win95pts</text>
+    <text class="tick" x="${compact ? L + 5 : L - 12}" y="${compact ? 120 : 116}" text-anchor="${compact ? "start" : "end"}">cpcs54</text>
+    <text class="tick" x="${W - R}" y="18" text-anchor="end">${compact ? "Off / on calls (log scale)" : "calls off over calls on, log scale"}</text>
     ${dots}
   </svg>`;
 }
@@ -176,6 +182,7 @@ function render(data: Data): void {
 
   const sheet = app.querySelector<HTMLElement>("#sheet")!;
   const chartBox = app.querySelector<HTMLElement>("#chart")!;
+  compactCallRatio.onchange = () => { chartBox.innerHTML = chart(cases, current); };
   let playback: Playback | null = null;
 
   const byName = (n: string) => cases.find((c) => c.problem === n)!;
