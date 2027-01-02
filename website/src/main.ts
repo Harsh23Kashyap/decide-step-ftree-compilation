@@ -81,21 +81,19 @@ function render(data: Data): void {
   app.innerHTML = `
   <section class="split" aria-labelledby="q" style="margin-top:0">
     <div>
-      <h1 id="q">Early decisions in classifier compilation</h1>
-<details class="study-question"><summary>Read the full question</summary><p>How many recursive calls does the compiler save by returning once all remaining feature assignments lead to the same class?</p></details>
-      <p class="lede">Zhang and Darwiche compile the class formula of a Bayesian network classifier, the set of feature instances that receive one class, by walking a feature tree cut from a jointree. Their Table 2 reports a mean compile width of ${v(data, "C10", 1)} on win95pts and ${v(data, "C10", 3)} on cpcs54, below the width of brute force.</p>
-      <div class="finding">
-        <p class="label">Our finding, the authors' compiler on win95pts and cpcs54 at the problem-file thresholds</p>
-        <p>With the decide step on, the compiler made fewer recursive calls on ${v(data, "C1", 0)} of ${v(data, "C1", 1)} evaluated problems. Off over on, the geometric mean call ratio was ${v(data, "C2", 0)} (${v(data, "C2", 3)} percent interval ${v(data, "C2", 1)} to ${v(data, "C2", 2)}).</p>
-        <p class="label">Control</p>
-        <p>The same compiler on the same jointree with the decide step switched off. Model counts agreed between the two arms on ${v(data, "C4", 0)} of ${v(data, "C4", 0)} problems.</p>
-      </div>
+      <h1 id="q">How many calls does an early decision save?</h1>
+      <p class="lede">The early decision step cut recursive compiler calls on <strong>${v(data, "C1", 0)} of ${v(data, "C1", 1)} evaluated problems</strong>. Turning it off took <strong>${v(data, "C2", 0)}× as many calls</strong> by geometric mean.</p>
+      <p><a class="action" href="#bench">Compare saved compiler runs</a></p>
+      <details class="study-question">
+        <summary>See the control and what the study counted</summary>
+        <p>The compiler can stop early once all remaining feature assignments lead to the same class. Each comparison used the same compiler and inference tree. The two settings produced the same model counts on all ${v(data, "C4", 0)} evaluated problems.</p>
+        <p>Three of the 40 problems were excluded because both settings disagreed with the independent classifier. The 95% interval for the call ratio was ${v(data, "C2", 1)} to ${v(data, "C2", 2)}.</p>
+      </details>
     </div>
     <div class="panel ledger">
       <h2>One saved problem: <span class="mono">${esc(saved.problem)}</span></h2>
       <p>The evaluated problem whose call ratio is closest to the geometric mean.</p>
       ${bars(saved)}
-      <a class="action" href="#bench">Open the problem bench</a>
     </div>
   </section>
 
